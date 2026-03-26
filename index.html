@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PARADA — Ciclo Jurídico Inteligente</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ░░ HEADER ░░ -->
+  <header>
+    <div class="header-left">
+      <span class="logo-mark">▣</span>
+      <div>
+        <h1>PARADA</h1>
+        <span class="sub">Ciclo Jurídico Inteligente · Santander</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <div id="status-dot" class="dot loading"></div>
+      <span id="status-text" class="mono">conectando ao Odoo…</span>
+    </div>
+  </header>
+
+  <!-- ░░ LAYOUT ░░ -->
+  <div class="layout">
+
+    <!-- ░░ PIPELINE SIDEBAR ░░ -->
+    <aside id="sidebar">
+      <p class="sidebar-title mono">ETAPAS DO FLUXO</p>
+      <ul id="etapa-list"></ul>
+    </aside>
+
+    <!-- ░░ MAIN CONTENT ░░ -->
+    <main id="main">
+      <div id="stage-header">
+        <span id="stage-icon"></span>
+        <div>
+          <h2 id="stage-title">Selecione uma etapa</h2>
+          <p id="stage-subtitle" class="mono">— / —</p>
+        </div>
+      </div>
+
+      <div id="cases-grid">
+        <!-- 3 case cards rendered here -->
+        <div class="placeholder-msg">
+          <span>◈</span>
+          <p>Aguardando seleção de etapa</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- ░░ DETAIL PANEL ░░ -->
+    <aside id="detail-panel" class="closed">
+      <div class="panel-header">
+        <span id="panel-processo" class="mono">—</span>
+        <button id="close-panel" onclick="fecharPainel()">✕</button>
+      </div>
+
+      <div class="panel-state-badge">
+        <span id="panel-state">—</span>
+      </div>
+
+      <div id="panel-fields">
+        <!-- animated fields go here -->
+      </div>
+    </aside>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
